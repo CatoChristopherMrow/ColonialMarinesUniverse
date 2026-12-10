@@ -1,4 +1,10 @@
 - type: entity
+  parent: RMCSkillBase
+  id: CMUSkillRadio
+  name: Radio
+  categories: [ HideSpawnMenu ]
+
+- type: entity
   id: AU14SkillPresetPlatoonSeniorSergeant
   name: Senior Sergeant
   categories: [ HideSpawnMenu ]
@@ -48,6 +54,7 @@
   components:
   - type: SkillPreset
     skills:
+      CMUSkillRadio: 1
       RMCSkillLeadership: 1
       RMCSkillJtac: 4
       RMCSkillFirearms: 1

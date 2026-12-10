@@ -1,13 +1,19 @@
 - type: startingGear
-  id: CMUGearUPPGOVFORRadioTelephoneOperator
+  id: CMUGearUPPGOVFORRadioTrafficOperator
   equipment:
-    id: AU14JobIDCardGOVFORFireteamLeader
+    back: ANPRC117GRadioFilled
+    pocket1: ANPRCFillCardGOVFOR
+    pocket2: ANPRCFreqCard
+    id: AU14JobIDCardGOVFORRadioTrafficOperator
     ears: AU14HeadsetGovforMarineFTL
     head: AU14UPPPeakedFTL
     
 - type: startingGear
-  id: CMUGearUPPOPFORRadioTelephoneOperator
+  id: CMUGearUPPOPFORRadioTrafficOperator
   equipment:
-    id: AU14JobIDCardOPFORFireteamLeader
+    back: ANPRC117GRadioOPFORFilled
+    pocket1: ANPRCFillCardOPFOR
+    pocket2: ANPRCFreqCardOPFOR
+    id: AU14JobIDCardOPFORRadioTrafficOperator
     ears: AU14HeadsetOpforMarineFTL
     head: AU14UPPPeakedFTL

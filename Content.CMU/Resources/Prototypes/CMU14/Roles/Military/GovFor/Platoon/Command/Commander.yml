@@ -34,10 +34,11 @@
     commandElement: true
   - type: CommendationGiver
   - type: InnateCommandSpeech
-  - type: ANPRCRadioUser
   - type: ANPRCCryptoAuthority
   - type: Skills
     preset: CMUSkillPresetPlatoonCommanderBattalion
+    skills:
+      CMUSkillRadio: 1
   - type: JobPrefix
     prefix: au14-job-prefix-govforplatco
   - type: AU14SilenceOrderAbility

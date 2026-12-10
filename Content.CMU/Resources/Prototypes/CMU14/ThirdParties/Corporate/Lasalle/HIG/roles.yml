@@ -149,7 +149,8 @@
     - CMULasalle
   - type: Skills
     preset: CMUSkillPresetLasalleHIGTeamLeader
-  - type: ANPRCRadioUser # runs the AN/PRC-117G backpack like an RTO
+    skills:
+      CMUSkillRadio: 1
   - type: EquipEntityPreset
     preset: CMUSurvivorPresetLasalleHIGRecycler
   - type: TacticalMapIcon
@@ -274,6 +275,8 @@
     - CMULasalle
   - type: Skills
     preset: CMUSkillPresetLasalleHIGOperationsCommander
+    skills:
+      CMUSkillRadio: 1
   - type: EquipEntityPreset
     preset: CMUSurvivorPresetLasalleNoGun
   - type: TacticalMapIcon
@@ -285,7 +288,6 @@
       state: background_lasalle
   - type: MotionDetectorTracked
   - type: RMCAllowSuitStorage
-  - type: ANPRCRadioUser # RTO trained: can run the AN/PRC-117G backpack
   - type: Language # English by default, plus the team's tactical signing
     spokenLanguages:
     - English

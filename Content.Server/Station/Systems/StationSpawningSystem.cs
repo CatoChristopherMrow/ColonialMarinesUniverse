@@ -701,8 +701,8 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
             case "PlatoonCorpsman":
                 jobClass = PlatoonJobClass.PlatoonCorpsman;
                 return true;
-            case "RadioTelephoneOperator":
-                jobClass = PlatoonJobClass.RadioTelephoneOperator;
+            case "RadioTrafficOperator":
+                jobClass = PlatoonJobClass.RadioTrafficOperator;
                 return true;
             case "SectionSergeant":
                 jobClass = PlatoonJobClass.SectionSergeant;

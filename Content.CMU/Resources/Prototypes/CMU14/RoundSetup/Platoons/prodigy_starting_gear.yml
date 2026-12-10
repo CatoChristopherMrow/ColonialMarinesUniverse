@@ -257,9 +257,12 @@
     - ANPRCFillCardGOVFOR
 
 - type: startingGear
-  id: CMUGearProdigyGOVFORRadioTelephoneOperator
+  id: CMUGearProdigyGOVFORRadioTrafficOperator
   equipment:
-    id: AU14JobIDCardGOVFORFireteamLeader
+    back: ANPRC117GRadioFilled
+    pocket1: ANPRCFillCardGOVFOR
+    pocket2: ANPRCFreqCard
+    id: AU14JobIDCardGOVFORRadioTrafficOperator
     ears: AU14HeadsetGovforMarineFTL
     jumpsuit: CMUProdigyUniformStandard
     head: CMUProdigyHelmetSL
@@ -392,9 +395,12 @@
     - ANPRCFillCardOPFOR
 
 - type: startingGear
-  id: CMUGearProdigyOPFORRadioTelephoneOperator
+  id: CMUGearProdigyOPFORRadioTrafficOperator
   equipment:
-    id: AU14JobIDCardOPFORFireteamLeader
+    back: ANPRC117GRadioOPFORFilled
+    pocket1: ANPRCFillCardOPFOR
+    pocket2: ANPRCFreqCardOPFOR
+    id: AU14JobIDCardOPFORRadioTrafficOperator
     ears: AU14HeadsetOpforMarineFTL
     jumpsuit: CMUProdigyUniformStandard
     head: CMUProdigyHelmetSL

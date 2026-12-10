@@ -98,7 +98,7 @@ public sealed partial class CMUCharacterLanguageSystem : EntitySystem
         "ExecutiveOfficer",
         "JuniorOfficer",
         "IntelOfficer",
-        "RadioTelephoneOperator",
+        "RadioTrafficOperator",
         "SquadSergeant",
     };
 

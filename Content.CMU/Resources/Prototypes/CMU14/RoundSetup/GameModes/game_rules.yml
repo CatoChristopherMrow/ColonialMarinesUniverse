@@ -20,7 +20,6 @@
       AU14JobGOVFORPlatOp: 3
       AU14JobGOVFOROfficerIntel: 1
       AU14JobGOVFORSquadSergeant: 3
-      AU14JobGOVFORRadioTelephoneOperator: 3
       AU14JobGOVFORRadioTrafficOperator: 3
       AU14JobGOVFORSquadRifleman: 75
       CMUJobGOVFORDroneOperator: 1
@@ -62,7 +61,6 @@
       AU14JobOPFORPlatOp: 4
       AU14JobOPFOROfficerIntel: 1
       AU14JobOPFORSquadSergeant: 3
-      AU14JobOPFORRadioTelephoneOperator: 3
       AU14JobOPFORRadioTrafficOperator: 3
       AU14JobOPFORSquadRifleman: 75
       CMUJobOPFORDroneOperator: 1

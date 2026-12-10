@@ -277,7 +277,7 @@
   name: fireteam leader dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORRadioTelephoneOperator
+    job: AU14JobGOVFORRadioTrafficOperator
 
 - type: entity
   parent: CMUDogTagsGOVFOR

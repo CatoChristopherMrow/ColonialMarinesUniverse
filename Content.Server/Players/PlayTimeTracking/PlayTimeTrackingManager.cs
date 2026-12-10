@@ -80,8 +80,10 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
         ["AU14JobOPFORk9handler"] = "AU14JobThirdPartyK9Handler",
 
         // Typos
-        ["AU14JobOpforRadioTelephoneOoperator"] = "AU14JobGOVFORRadioTelephoneOperator",
-        ["AU14JobGOVFORRadioTelephoneOoperator"] = "AU14JobGOVFORRadioTelephoneOperator",
+        ["AU14JobOpforRadioTelephoneOoperator"] = "AU14JobGOVFORRadioTrafficOperator",
+        ["AU14JobGOVFORRadioTelephoneOperator"] = "AU14JobGOVFORRadioTrafficOperator",
+        ["AU14JobOPFORRadioTelephoneOperator"] = "AU14JobOPFORRadioTrafficOperator",
+        ["AU14JobGOVFORRadioTelephoneOoperator"] = "AU14JobGOVFORRadioTrafficOperator",
 
         // Casing
         ["AU14Jobmobboss"] = "AU14JobMobBoss",
@@ -123,7 +125,7 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
         ["AU14JobGOVFORDCCRMC"] = "AU14JobGOVFORDCC",
         ["AU14JobGOVFORPlatOpRMC"] = "AU14JobGOVFORPlatOp",
         ["AU14JobGOVFORDSPilotRMC"] = "AU14JobGOVFORDSPilot",
-        ["AU14JobGOVFORRadioTelephoneOperatorRMC"] = "AU14JobGOVFORRadioTelephoneOperator",
+        ["AU14JobGOVFORRadioTelephoneOperatorRMC"] = "AU14JobGOVFORRadioTrafficOperator",
         ["AU14JobGOVFORSectionSergeantRMC"] = "AU14JobGOVFORSectionSergeant",
         ["AU14JobGOVFORSquadAutomaticRiflemanRMC"] = "AU14JobGOVFORSquadAutomaticRifleman",
         ["AU14JobGOVFORSquadRiflemanRMC"] = "AU14JobGOVFORSquadRifleman",
@@ -135,7 +137,7 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
         ["AU14JobGOVFORDCCUPP"] = "AU14JobGOVFORDCC",
         ["AU14JobGOVFORPlatOpUPP"] = "AU14JobGOVFORPlatOp",
         ["AU14JobGOVFORDSPilotUPP"] = "AU14JobGOVFORDSPilot",
-        ["AU14JobGOVFORRadioTelephoneOperatorUPP"] = "AU14JobGOVFORRadioTelephoneOperator",
+        ["AU14JobGOVFORRadioTelephoneOperatorUPP"] = "AU14JobGOVFORRadioTrafficOperator",
         ["AU14JobGOVFORSectionSergeantUPP"] = "AU14JobGOVFORSectionSergeant",
         ["AU14JobGOVFORSquadAutomaticRiflemanUPP"] = "AU14JobGOVFORSquadAutomaticRifleman",
         ["AU14JobGOVFORSquadRiflemanUPP"] = "AU14JobGOVFORSquadRifleman",
@@ -147,7 +149,7 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
         ["AU14JobGOVFORDCCWYPMC"] = "AU14JobGOVFORDCC",
         ["AU14JobGOVFORPlatOpWYPMC"] = "AU14JobGOVFORPlatOp",
         ["AU14JobGOVFORDSPilotWYPMC"] = "AU14JobGOVFORDSPilot",
-        ["AU14JobGOVFORRadioTelephoneOperatorWYPMC"] = "AU14JobGOVFORRadioTelephoneOperator",
+        ["AU14JobGOVFORRadioTelephoneOperatorWYPMC"] = "AU14JobGOVFORRadioTrafficOperator",
         ["AU14JobGOVFORSectionSergeantWYPMC"] = "AU14JobGOVFORSectionSergeant",
         ["AU14JobGOVFORSquadAutomaticRiflemanWYPMC"] = "AU14JobGOVFORSquadAutomaticRifleman",
         ["AU14JobGOVFORSquadRiflemanWYPMC"] = "AU14JobGOVFORSquadRifleman",

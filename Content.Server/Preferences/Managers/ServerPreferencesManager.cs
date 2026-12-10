@@ -106,6 +106,7 @@ namespace Content.Server.Preferences.Managers
         {
 
             var jobs = profile.Jobs.ToDictionary(j => new ProtoId<JobPrototype>(j.JobName), j => (JobPriority) j.Priority);
+            MigrateFireteamLeaderPreference(jobs);
             var antags = profile.Antags.Select(a => new ProtoId<AntagPrototype>(a.AntagName));
             var traits = profile.Traits.Select(t => new ProtoId<TraitPrototype>(t.TraitName));
 
@@ -331,6 +332,12 @@ namespace Content.Server.Preferences.Managers
             return preferences;
         }
 
+        private static void MigrateFireteamLeaderPreference(Dictionary<ProtoId<JobPrototype>, JobPriority> jobs)
+        {
+            if (jobs.Remove("AU14JobGOVFORRadioTelephoneOperator", out var priority))
+                jobs.TryAdd("AU14JobGOVFORRadioTrafficOperator", priority);
+        }
+
         private static Dictionary<string, Dictionary<ProtoId<JobPrototype>, JobPriority>> ConvertGamemodeJobPriorities(
             string? raw)
         {
@@ -361,6 +368,7 @@ namespace Content.Server.Preferences.Managers
                         mappedJobs[new ProtoId<JobPrototype>(job)] = (JobPriority) priority;
                     }
 
+                    MigrateFireteamLeaderPreference(mappedJobs);
                     preferences[gamemode] = mappedJobs;
                 }
             }

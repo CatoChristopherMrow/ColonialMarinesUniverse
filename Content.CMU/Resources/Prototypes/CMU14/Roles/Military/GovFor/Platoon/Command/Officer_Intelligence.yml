@@ -31,9 +31,10 @@
     suffix: OPS
     commandElement: true
     category: INTEL
-  - type: ANPRCRadioUser # command staff are radio trained, backup manpack operators
   - type: Skills
     preset: AU14SkillPresetOfficerIntel
+    skills:
+      CMUSkillRadio: 1
   - type: JobPrefix
     prefix: au14-job-prefix-govforintel
   - type: RMCSpeechBubbleSpecificStyle
@@ -59,7 +60,7 @@
     #   prefix: au14-job-prefix-govforintelCMBCIU
   requirements:
   - !type:RoleTimeRequirement
-    role: AU14JobGOVFORRadioTelephoneOperator
+    role: AU14JobGOVFORRadioTrafficOperator
     time: 7200 # 2 hours
   - !type:AgeRequirement
     requiredAge: 25
@@ -204,7 +205,7 @@
   roundForce: UPP
   requirements:
   - !type:RoleTimeRequirement
-    role: AU14JobGOVFORRadioTelephoneOperator
+    role: AU14JobGOVFORRadioTrafficOperator
     time: 7200 # 2 hours
   name: Intelligence Officer
   spawnMenuRoleName: Intelligence Officer (UPP)
@@ -221,7 +222,7 @@
   roundForce: WYPMC
   requirements:
   - !type:RoleTimeRequirement
-    role: AU14JobGOVFORRadioTelephoneOperator
+    role: AU14JobGOVFORRadioTrafficOperator
     time: 7200 # 2 hours
   name: PMC Intelligence Analyst
   spawnMenuRoleName: Intelligence Officer (WYPMC)

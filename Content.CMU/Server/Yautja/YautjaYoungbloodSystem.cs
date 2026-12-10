@@ -49,7 +49,7 @@ public sealed partial class YautjaYoungbloodSystem : EntitySystem
         "AU14JobGOVFORWeaponsSpecialist",
         "AU14JobGOVFORSquadAutomaticRifleman",
         "AU14JobGOVFORSquadSergeant",
-        "AU14JobGOVFORRadioTelephoneOperator",
+        "AU14JobGOVFORRadioTrafficOperator",
         "CMUJobGOVFORDroneOperator",
         "CMUJobGOVFORMortarOperator",
         "CMJobRifleman",

@@ -24,7 +24,7 @@
   roundComponents:
   - type: AU14CallsignRole
     suffix: ROMEO
-  - type: ANPRCRadioUser
+  - type: AU14CallToAttentionAbility
   - type: Skills
     preset: AU14SkillPresetPlatoonRTO
   - type: JobPrefix
@@ -67,8 +67,8 @@
   ranks:
     RMCRankCivilian: []
   chevrons:
-    RMCRankLanceCorporal:
-      entity: AU14ChevronUSCMLanceCorporal
+    RMCRankCorporal:
+      entity: AU14ChevronUSCMCorporal
       requirements: []
 
 - type: playTimeTracker
@@ -172,3 +172,63 @@
     job_id: AU14JobOPFORRadioTrafficOperator
   - type: Sprite
     state: syn_spawn
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: AU14SpawnPointGOVFORRadioTelephoneOperator
+  name: Spawn Point GOVFOR Radio Traffic Operator
+  components:
+  - type: SpawnPoint
+    job_id: AU14JobGOVFORRadioTrafficOperator
+  - type: Sprite
+    state: syn_spawn
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: AU14SpawnPointopforRadioTelephoneOperator
+  name: Spawn Point opfor Radio Traffic Operator
+  components:
+  - type: SpawnPoint
+    job_id: AU14JobOPFORRadioTrafficOperator
+  - type: Sprite
+    state: syn_spawn
+
+- type: job
+  parent: AU14JobRadioTrafficOperatorBase
+  id: AU14JobGOVFORRadioTrafficOperatorRMC
+  roundForce: RMC
+  spawnMenuRoleName: Radio Traffic Operator (TWE RMC)
+  ranks:
+    RMC_Corporal:
+    - !type:RoleTimeRequirement
+      role: AU14JobGOVFORSquadAutomaticRifleman
+      time: 216000 # 60 hours
+    RMC_LanceCorporal:
+    - !type:RoleTimeRequirement
+      role: AU14JobGOVFORSquadAutomaticRifleman
+      time: 108000 # 30 hours
+    RMC_Marine: []
+
+- type: job
+  parent: AU14JobRadioTrafficOperatorBase
+  id: AU14JobGOVFORRadioTrafficOperatorUPP
+  roundForce: UPP
+  spawnMenuRoleName: Radio Traffic Operator (UPP)
+  ranks:
+    UPP_SeniorGefreiter:
+    - !type:RoleTimeRequirement
+      role: AU14JobGOVFORRadioTrafficOperator
+      time: 108000 # 30 hours
+    UPP_Gefreiter: []
+
+- type: job
+  parent: AU14JobRadioTrafficOperatorBase
+  id: AU14JobGOVFORRadioTrafficOperatorWYPMC
+  roundForce: WYPMC
+  spawnMenuRoleName: Radio Traffic Operator (WYPMC)
+  ranks:
+    AU14RankWeYuSeniorOperator:
+    - !type:RoleTimeRequirement
+      role: AU14JobGOVFORRadioTrafficOperator
+      time: 108000 # 30 hours
+    AU14RankWeYuOperator: []

@@ -31,12 +31,13 @@
   - type: AU14CallsignRole
     suffix: ACTUAL
     radioTag: SL
-  - type: ANPRCRadioUser # radio trained so an SL can run the manpack if the RTO drops, they don't spawn with one
   - type: CMVendorUser
     id: AU14JobSquadSergeantBase
     points: 42
   - type: Skills
     preset: AU14SkillPresetPlatoonSergeant
+    skills:
+      CMUSkillRadio: 1
   - type: RMCSpeechBubbleSpecificStyle
     speechStyleClass: commanderSpeech
   - type: JobPrefix
@@ -69,7 +70,7 @@
     group: CMUDepartmentsMilitary
     time: 18000 # 5 hours
   - !type:RoleTimeRequirement
-    role: AU14JobGOVFORRadioTelephoneOperator
+    role: AU14JobGOVFORRadioTrafficOperator
     time: 18000 # 5 hours
   - !type:TraitsRequirement
     inverted: true
@@ -230,7 +231,7 @@
     group: CMUDepartmentsMilitary
     time: 18000 # 5 hours
   - !type:RoleTimeRequirement
-    role: AU14JobGOVFORRadioTelephoneOperator
+    role: AU14JobGOVFORRadioTrafficOperator
     time: 18000 # 5 hours
   spawnMenuRoleName: Squad Leader (UPP)
   overwatchRoleName: Squad Leader
@@ -246,7 +247,7 @@
     group: CMUDepartmentsMilitary
     time: 18000 # 5 hours
   - !type:RoleTimeRequirement
-    role: AU14JobGOVFORRadioTelephoneOperator
+    role: AU14JobGOVFORRadioTrafficOperator
     time: 18000 # 5 hours
   name: PMC Squad Leader
   ranks:

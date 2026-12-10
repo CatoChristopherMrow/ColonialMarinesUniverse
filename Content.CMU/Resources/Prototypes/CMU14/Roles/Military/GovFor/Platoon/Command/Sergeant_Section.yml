@@ -30,9 +30,10 @@
   - type: AU14CallsignRole
     suffix: "7"
     commandElement: true
-  - type: ANPRCRadioUser # senior NCO is radio trained, backup manpack operator
   - type: Skills
     preset: AU14SkillPresetPlatoonSeniorSergeant
+    skills:
+      CMUSkillRadio: 1
   - type: RMCSpeechBubbleSpecificStyle
     speechStyleClass: commanderSpeech
   - type: JobPrefix
@@ -50,6 +51,7 @@
     RMC:
     - type: Skills
       skills:
+        CMUSkillRadio: 1
         RMCSkillConstruction: 2
         RMCSkillCqc: 1
         RMCSkillEndurance: 2
@@ -67,6 +69,7 @@
     UPP:
     - type: Skills
       skills:
+        CMUSkillRadio: 1
         RMCSkillConstruction: 2
         RMCSkillCqc: 1
         RMCSkillEndurance: 2
@@ -84,6 +87,7 @@
     WYPMC:
     - type: Skills
       skills:
+        CMUSkillRadio: 1
         RMCSkillConstruction: 2
         RMCSkillCqc: 1
         RMCSkillEndurance: 2

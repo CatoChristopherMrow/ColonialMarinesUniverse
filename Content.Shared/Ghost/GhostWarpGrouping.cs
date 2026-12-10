@@ -301,7 +301,7 @@ public static class GhostWarpGrouping
                 "AutomaticRifleman",
                 "WeaponsSpecialist",
                 "SmartGun",
-                "RadioTelephoneOperator",
+                "RadioTrafficOperator",
                 "RTO",
                 "MilitaryDoctor",
                 "Doctor",

@@ -31,10 +31,11 @@
     suffix: OPS
     commandElement: true
   - type: SeeNewPlayers
-  - type: ANPRCRadioUser
   - type: ANPRCCryptoAuthority
   - type: Skills
     preset: AU14SkillPresetPlatoonAdvisor
+    skills:
+      CMUSkillRadio: 1
   - type: RMCSpeechBubbleSpecificStyle
     speechStyleClass: commanderSpeech
   - type: JobPrefix
